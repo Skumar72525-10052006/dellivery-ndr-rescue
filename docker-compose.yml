@@ -1,0 +1,23 @@
+# Local development PostgreSQL 16 service.
+# Uses local-only dev credentials; never use these in hosted environments.
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: ndr-rescue-pg16
+    environment:
+      POSTGRES_DB: ndr_rescue
+      POSTGRES_USER: ndr_user
+      POSTGRES_PASSWORD: ndr_local_dev_only
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ndr_user -d ndr_rescue"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+
+volumes:
+  pgdata:
