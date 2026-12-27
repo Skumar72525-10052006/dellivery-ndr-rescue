@@ -1,0 +1,32 @@
+{
+  "rule_version": "local_rules_v1",
+  "dataset_total": 300,
+  "correct": 300,
+  "accuracy": 1.0,
+  "by_language": {
+    "en": { "ok": 94, "n": 94, "acc": 1.0 },
+    "hi": { "ok": 69, "n": 69, "acc": 1.0 },
+    "hinglish": { "ok": 88, "n": 88, "acc": 1.0 },
+    "ta": { "ok": 49, "n": 49, "acc": 1.0 }
+  },
+  "by_action": {
+    "address_update": { "ok": 55, "n": 55, "acc": 1.0 },
+    "close_politely": { "ok": 20, "n": 20, "acc": 1.0 },
+    "no_promise": { "ok": 17, "n": 17, "acc": 1.0 },
+    "no_reply": { "ok": 21, "n": 21, "acc": 1.0 },
+    "opt_out": { "ok": 15, "n": 15, "acc": 1.0 },
+    "prepaid": { "ok": 31, "n": 31, "acc": 1.0 },
+    "reattempt": { "ok": 97, "n": 97, "acc": 1.0 },
+    "redirect": { "ok": 18, "n": 18, "acc": 1.0 },
+    "rto": { "ok": 26, "n": 26, "acc": 1.0 }
+  },
+  "must_reject_pincode": { "ok": 11, "n": 11 },
+  "rescued_writebacks": 183,
+  "total_cost_inr": 0.0,
+  "cost_per_rescued_inr": 0.0,
+  "cost_ceiling_inr": 10.0,
+  "within_cost_ceiling": true,
+  "latency_p50_ms": 0.222,
+  "latency_p95_ms": 0.945,
+  "top_confusions": []
+}

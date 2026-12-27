@@ -30,6 +30,7 @@ LOCKED_SAFETY_INVARIANTS: tuple[str, ...] = (
 _EVAL_REPORT_PATHS: tuple[Path, ...] = (
     Path(__file__).resolve().parents[3] / "evals" / "reports" / "g1_eval_report.json",
     Path.cwd() / "evals" / "reports" / "g1_eval_report.json",
+    Path(__file__).resolve().parents[1] / "config" / "g1_eval_summary.json",
 )
 
 router = APIRouter(prefix="/api/ops", tags=["ops"])
