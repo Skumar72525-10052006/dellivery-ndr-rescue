@@ -1,0 +1,42 @@
+# NEVER copy real client data, secrets, or local archives into images
+Client Shared Files/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# VCS & local tooling
+.git/
+.github/
+.venv/
+venv/
+.agents/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/dist/
+
+# Docs / skill catalogs / logs / reports
+*.md
+!README.md
+logs/
+*.log
+*.db
+*.sqlite*
+evals/reports/
+tests/
+docs/
+specs/
+planning/
+design/
+prompts/
+operations/
+testing/
+schemas/

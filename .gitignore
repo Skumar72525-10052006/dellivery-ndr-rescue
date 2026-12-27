@@ -1,0 +1,102 @@
+# ------------------------------------------------------------------
+# Client Data (CRITICAL: Public repo — NEVER commit real pilot data)
+# ------------------------------------------------------------------
+Client Shared Files/
+*.jsonl.local
+ndr_events.jsonl
+sample_conversations.jsonl
+
+# ------------------------------------------------------------------
+# Secrets & Environment Variables
+# ------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+secrets.json
+
+# ------------------------------------------------------------------
+# Python & Tooling
+# ------------------------------------------------------------------
+.venv/
+.venv312/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+build/
+dist/
+
+# ------------------------------------------------------------------
+# Node / Frontend
+# ------------------------------------------------------------------
+node_modules/
+frontend/dist/
+.vite/
+.next/
+*.tsbuildinfo
+
+# ------------------------------------------------------------------
+# Local Databases, Logs & Generated Eval Reports
+# ------------------------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+logs/
+evals/reports/*.json
+evals/reports/*.csv
+evals/reports/*.html
+evals/reports/*.md
+
+# ------------------------------------------------------------------
+# Local-Only Working Docs & Agent Tooling (kept on disk, off GitHub)
+# ------------------------------------------------------------------
+.agents/
+AGENTS.md
+GEMINI.md
+CONTRIBUTING.md
+CHANGELOG.md
+specs/
+planning/
+design/
+prompts/
+testing/
+operations/
+evals/README.md
+evals/metrics/
+.github/pull_request_template.md
+.github/ISSUE_TEMPLATE/
+docs/CONVENTIONS.md
+docs/DATA_MODEL.md
+docs/DEPENDENCIES.md
+docs/ERROR_HANDLING.md
+docs/TECH_STACK.md
+docs/TECHNICAL_SPECIFICATION.md
+catalog.md
+catalog_packs.md
+catalog_library.md
+local_catalog.md
+
+# ------------------------------------------------------------------
+# OS & Editors
+# ------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
