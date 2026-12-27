@@ -1,0 +1,28 @@
+{
+  "brands": [
+    {
+      "brand_id": "default",
+      "display_name": "Dellivery Partner",
+      "tone": "warm_concise",
+      "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+      "languages": ["en", "hi", "hinglish", "ta"],
+      "reminder_hours": 2
+    },
+    {
+      "brand_id": "kora_craft",
+      "display_name": "Kora Craft",
+      "tone": "warm_concise",
+      "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+      "languages": ["en", "hi", "hinglish", "ta"],
+      "reminder_hours": 3
+    },
+    {
+      "brand_id": "metro_essentials",
+      "display_name": "Metro Essentials",
+      "tone": "neutral_direct",
+      "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+      "languages": ["en", "hinglish", "hi"],
+      "reminder_hours": 2
+    }
+  ]
+}
