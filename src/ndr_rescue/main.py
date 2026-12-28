@@ -226,12 +226,12 @@ def create_app(
             request_id=rid,
         )
 
-    @app.get("/health/live", tags=["health"])
+    @app.api_route("/health/live", methods=["GET", "HEAD"], tags=["health"])
     async def health_live() -> dict[str, str]:
         return {"status": "ok"}
 
-    @app.get("/health/ready", tags=["health"])
-    @app.get("/health", tags=["health"])
+    @app.api_route("/health/ready", methods=["GET", "HEAD"], tags=["health"])
+    @app.api_route("/health", methods=["GET", "HEAD"], tags=["health"])
     async def health_ready(request: Request) -> JSONResponse:
         ok = await check_db_ready(request.app.state.engine)
         if ok:
